@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# C / C++
+*.o
+*.a
+*.so
+slave/slave_worker
+
+# Project specific
+/tmp/
+*.log
+results/
+merged_book_*.txt
+benchmark_results.json
